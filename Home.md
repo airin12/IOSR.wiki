@@ -8,3 +8,5 @@ OpenTSDB
 * Instalacja bazy danych.  
 * Zapoznanie z działaniem bazy typu TSDB (metryki, timestamps, mechanizmy put i query).
   
+Użyte zapytania:
+* 
