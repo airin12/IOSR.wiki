@@ -2,4 +2,4 @@
 
 Analiza struktury systemu.
 Instalacja bazy danych.
-Zapoznanie z działaniem bazy typu TSDB
+Zapoznanie z działaniem bazy typu TSDB (metryki, timestamps, mechanizmy put i query).
