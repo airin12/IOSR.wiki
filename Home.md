@@ -9,9 +9,10 @@ OpenTSDB
 * Zapoznanie z działaniem bazy typu TSDB (metryki, timestamps, mechanizmy put i query).
   
 Użyte zapytania:
-* ./tsdb mkmetric agh.edu.pl
-* telnet do OpenTSDB
+* tworzenie metryki
+ - ./tsdb mkmetric agh.edu.pl
+* telnet do OpenTSDB i dodanie rekordów
  -  put agh.edu.pl 1356998400 42.5 host=ja
 * queries 
  - ./tsdb query 10y-ago sum agh.edu.pl host=ja
- -  ./tsdb query 10y-ago max agh.edu.pl host=ja
+ - ./tsdb query 10y-ago max agh.edu.pl host=ja
