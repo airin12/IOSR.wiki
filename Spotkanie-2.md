@@ -1,4 +1,4 @@
 * Ustalenie podziału prac  
 * Instalacja nginx  
-* Instalacja Grafany
+* Instalacja Grafany (oraz elasticsearch, wymagane?)
 * Sprecyzowanie typu przechowywanych danych w bazie HBase  
