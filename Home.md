@@ -6,3 +6,6 @@ Marcin Bogusz
 ## Spotkania
 [Spotkanie 1](Spotkanie 1)  
 [Spotkanie 2](Spotkanie 2)
+
+## Spotkania z prowadzącym
+[Spotkanie z prowadzącym 1](Spotkanie z prowadzącym 1)
