@@ -1,1 +1,4 @@
-a
+- przygotowanie proxy na nginx do OpenTSDB (brak obsługi api/remote w starszej wersji OpenTSDB)  
+- połączenie grafany z OpenTSDB
+- odczyt danych i wyświetlenie za pomocą Grafany
+- analizy możliwości integracji Apache Spark z OpenTSDB oraz Grafaną
