@@ -6,7 +6,7 @@ Marcin Bogusz
 ## Spotkania zespołu
 [Spotkanie 1](Spotkanie 1)  
 [Spotkanie 2](Spotkanie 2)  
-[Spotkanie 3](Spotkanie 3)
+[Spotkanie 3](Spotkanie 3)  
 [Spotkanie 4](Spotkanie 4)
 
 ## Spotkania z prowadzącym
