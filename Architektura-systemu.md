@@ -1,3 +1,3 @@
 ### Diagram architektury
 
-[[iosr2.png]]
+[[iosr3.png]]
