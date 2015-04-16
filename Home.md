@@ -3,10 +3,11 @@ Gabriela Fidyk
 Sebastian Łakomy  
 Marcin Bogusz  
 
-## Spotkania
+## Spotkania zespołu
 [Spotkanie 1](Spotkanie 1)  
 [Spotkanie 2](Spotkanie 2)  
 [Spotkanie 3](Spotkanie 3)
+[Spotkanie 4](Spotkanie 4)
 
 ## Spotkania z prowadzącym
 [Spotkanie z prowadzącym 1](Spotkanie z prowadzącym 1)  
