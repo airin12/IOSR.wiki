@@ -12,7 +12,7 @@ Marcin Bogusz
 ## Spotkania z prowadzącym
 [Spotkanie z prowadzącym 1](Spotkanie z prowadzącym 1)  
 [Spotkanie z prowadzącym 2](Spotkanie z prowadzącym 2)  
-[Spotkanie z prowadzącym 3](Spotkanie z prowadzącym 3)
+[Spotkanie z prowadzącym 3](Spotkanie z prowadzącym 3)  
 [Spotkanie z prowadzącym 4](Spotkanie z prowadzącym 4)  
 
 ## Dokumentacja
