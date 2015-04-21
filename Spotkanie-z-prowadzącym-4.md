@@ -12,3 +12,8 @@ Host 2 będzie zawierał:
 
 Ustalone zostało, że Spark powinien się komunikować z OpenTSDB bez dodatkowych protokołów sieciowych (a zatem nie ma konieczności rozszerzania OpenTSDB o dodatkowy interfejs dla Sparka).
 
+Jako cel na następne zajęcia zostały ustalone:
+- spisanie wymagań funkcjonalnych 
+- wyspecyfikowanie interfejsów powiędzy poszczególnymi częściami systemu
+- poprawienie diagramu architektury
+- przygotowanie wstępnej konfiguracji środowiska rozproszonego (OpenTSDB + HBase)
