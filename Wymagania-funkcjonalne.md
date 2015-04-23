@@ -30,7 +30,7 @@ Program będzie miał możliwość zdefiniowania następujących parametrów:
 
 ## 4. Możliwość uruchomienia  programu, który wczyta dane z pliku a następnie zapisze je w bazie danych.
 
-Użytkownik będzie miał możliwość uruchomienia osobnego programu do pobierania danych z dysku oraz wysyłania icg do bazy danych. Użytkownik będzie musiał zdefiniować formart pliku wejściowego: m.in. separator kolumn, numer kolumny, w której znajduje się pożądana wartość, numer kolumny, w której znajduje się odpowiedni tag.
+Użytkownik będzie miał możliwość uruchomienia osobnego programu do pobierania danych z dysku oraz wysyłania ich do bazy danych. Użytkownik będzie musiał zdefiniować format pliku wejściowego: m.in. separator kolumn, numer kolumny, w której znajduje się pożądana wartość, numer kolumny, w której znajduje się odpowiedni tag.
 
 Część danych będzie mogła być wczytana z pliku lub podana bezpośrednio jako argument programu.
 
