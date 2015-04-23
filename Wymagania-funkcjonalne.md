@@ -9,7 +9,6 @@ Aplikacja będzie wymagała podania parametrów specyficznych dla OpenTSDB (w ce
 Parametry wymagane:
 - metryka
 - agregator
-- tag (co najmniej jeden, może ich być więcej)
 - data (będą pobierane dane o dacie późniejszej niż podana)
  
 Dodatkowo użytkownik będzie mógł podać zapytanie w języku SparkSQL na pobranych danych w celu modyfikacji zbioru wynikowego. Aplikacja będzie udostępniać pełną funkcjonalność języka SparkSQL.
