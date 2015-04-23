@@ -4,7 +4,14 @@
 
 Użytkownik będzie mógł uruchomić narzędzie Grafana poprzez przeglądarkę internetową. Webowy interfejs zostanie rozszerzony o możliwość utworzenia Data Source dla Apache Sparka. W menu tworzenia nowego grafu użytkownik będzie mógł wybrać utworzony wcześniej Data Source, a następnie zdefiniować parametry zapytania, na podstawie których zostanie utworzony wykres.
 
-Aplikacja będzie wymagała podania parametrów specyficznych dla OpenTSDB (w celu odpowiedniego pobrania danych). 
+Aplikacja będzie wymagała podania parametrów specyficznych dla OpenTSDB (w celu odpowiedniego pobrania danych).  
+
+Parametry wymagane:
+- metryka
+- agregator
+- tag (co najmniej jeden, może ich być więcej)
+- data (będą pobierane dane o dacie późniejszej niż podana)
+ 
 Dodatkowo użytkownik będzie mógł podać zapytanie w języku SparkSQL na pobranych danych w celu modyfikacji zbioru wynikowego. Aplikacja będzie udostępniać pełną funkcjonalność języka SparkSQL.
 
 ## 2. Możliwość uruchomienia programu, który będzie generował dane typu time series i zapisywał je w bazie danych.
