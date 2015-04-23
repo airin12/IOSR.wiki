@@ -9,4 +9,11 @@ Dodatkowo użytkownik będzie mógł podać zapytanie w języku SparkSQL na pobr
 
 ## 2. Możliwość uruchomienia programu, który będzie generował dane typu time series i zapisywał je w bazie danych.
 
+Użytkownik będzie miał możliwość uruchomienia osobnego programu do generowania danych testowych. Program będzie miał możliwość zdefiniowania następujących parametrów:
+- metryka dla OpenTSDB
+- odstęp pomiędzy wysyłaniem do bazy kolejnych próbek danych
+- tagi
+- zakres generowanych danych
+- adres serwera OpenTSDB
+
 ## 3. Możliwość uruchomienia  programu, który wczyta dane z pliku a następnie zapisze je w bazie danych.
