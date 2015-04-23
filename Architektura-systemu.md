@@ -54,3 +54,17 @@ Jest to pojedyńcza instancja.
 ## 5. HBase
 
 Rozproszona baza danych, z której korzysta OpenTSDB do zapisywania danych. W systemie będzie uruchomiony HBase master oraz jeden HBase regionserver.
+
+
+
+## Skalowanie systemu
+
+W celu skalowania systemu w przypadku znaczącego zwiększenia się ilości danych można dołożyć dodatkowe do hosty i uruchomić na nich dodatkowe instancje poszczególnych elementów systemów.  
+
+W celu lepszej skalowalności można:
+- uruchomić dodatkowe DataNode'y HDFS'a 
+- uruchomić dodatkowe HBase regionservery
+- uruchomić dodatkowe Apache Spark Workery
+- uruchomić dodatkowe instancje OpenTSDB
+
+Niestety OpenTSDB nie może utworzyć klastra. Wszystkie instancje są niezależne, więc zapytania musiały by być kierowane pod różne adresy.
