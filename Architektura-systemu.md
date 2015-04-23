@@ -47,7 +47,10 @@ Jeśli dodatkowo podane zostało zapytanie SparkSQL zostanie ono wykonane po wcz
 
 Baza danych typu timeseries. Udostępnia interfejs REST do zapisywania danych. Korzystają z niego generatory oraz program do wczytywania danych z pliku. Wszystkie dane są zapisywane w bazie HBase. Do zapisu używane jest odpowiednie API HBase. 
 
+Wymagane parametry zapytań podane są powyżej.
+
+Jest to pojedyńcza instancja.
+
 ## 5. HBase
 
-Rozproszona baza danych, z której korzysta OpenTSDB do zapisywania danych.
-Rozproszona baza danych, z której korzysta HBase. 
+Rozproszona baza danych, z której korzysta OpenTSDB do zapisywania danych. W systemie będzie uruchomiony HBase master oraz jeden HBase regionserver.
