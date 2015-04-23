@@ -1,7 +1,3 @@
-### Diagram 1
+### Diagram architektury
 
-[[iosr.png]]
-
-### Diagram 2
-
-[[iosr2.png]]
+[[iosr3.png]]
