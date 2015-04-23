@@ -14,6 +14,13 @@ Parametry wymagane:
 - metryka
 - agregator
 - data (będą pobierane dane o dacie późniejszej niż podana)
+
+Dane agregowane będą z użyciem Sparka. Dostępne agregatory to:
+- min
+- max
+- sum
+- dev
+- avg
  
 Dodatkowo użytkownik będzie mógł podać zapytanie w języku SparkSQL na pobranych danych w celu modyfikacji zbioru wynikowego. Aplikacja będzie udostępniać pełną funkcjonalność języka SparkSQL.
 
