@@ -42,3 +42,12 @@ Dodatkowo można podawać takie parametry jak:
 - downsampling
 
 Jeśli dodatkowo podane zostało zapytanie SparkSQL zostanie ono wykonane po wczytaniu danych do RDD. Następnie dane zostaną przekazane do Grafany.
+
+## 4. OpenTSDB
+
+Baza danych typu timeseries. Udostępnia interfejs REST do zapisywania danych. Korzystają z niego generatory oraz program do wczytywania danych z pliku. Wszystkie dane są zapisywane w bazie HBase. Do zapisu używane jest odpowiednie API HBase. 
+
+## 5. HBase
+
+Rozproszona baza danych, z której korzysta OpenTSDB do zapisywania danych.
+Rozproszona baza danych, z której korzysta HBase. 
