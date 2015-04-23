@@ -5,7 +5,7 @@
 ## 1. Grafana
 
 Grafana jest głównym elementem, z którym komunikuje się użytkownik. 
-Umożliwi ona stworzenie Data Source'a dla Apache Sparka i wysyłanie zapytań w celu pobrania danych i wyświetlenia ich na wykresie. Za odpowiednie wyświetlanie danych i pobieranie ich ze sparka będzie odpowiadało rozszerzenie "Apache Spark Client". Komunikowało się ono będzie z odpowiednim REST service'm i wysyłało zapytanie w formacie JSON.
+Umożliwi ona stworzenie Data Source'a dla Apache Sparka i wysyłanie zapytań w celu pobrania danych i wyświetlenia ich na wykresie. Za odpowiednie wyświetlanie danych i pobieranie ich ze Sparka będzie odpowiadało rozszerzenie "Apache Spark Client". Komunikowało się ono będzie z odpowiednim REST service'm i wysyłało zapytanie w formacie JSON.
 
 Wiadomość wysyłana do Apache Spark Client będzie zawierało parametry zapytania OpenTSDB oraz ewentualnie zapytanie SparkSQL.
 
@@ -23,7 +23,7 @@ Wiadomość wysyłana do Apache Spark Client może również zawierać zapytanie
 
 ## 2. Grafana REST Service
 
-Będzie to moduł pośredniczący w komunikacji pomiędzy Grafaną a Apache Spark. Będzie on odpowiadał za odpowiednie przekazanie zapytania z Grafany do Sparka, a także za odbiór wyników i przesłanie ich do Grafany w odpowiednim formacie.
+Będzie to moduł pośredniczący w komunikacji pomiędzy Grafaną a Apache Spark. Będzie on odpowiadał za konwersję zapytania z Grafany do Sparka, a także za odbiór wyników i przesłanie ich do Grafany w odpowiednim formacie.
 
 ## 3. Apache Spark
 
@@ -49,7 +49,7 @@ Baza danych typu timeseries. Udostępnia interfejs REST do zapisywania danych. K
 
 Wymagane parametry zapytań podane są powyżej.
 
-Jest to pojedyńcza instancja.
+W systemie będzie uruchomiona jedna instancja OpenTSDB.
 
 ## 5. HBase
 
