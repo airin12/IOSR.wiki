@@ -20,3 +20,9 @@ Dodatkowo można podawać takie parametry jak:
 - downsampling
 
 Wiadomość wysyłana do Apache Spark Client może również zawierać zapytanie w języku SparkSQL.
+
+## 2. Grafana REST Service
+
+Będzie to moduł pośredniczący w komunikacji pomiędzy Grafaną a Apache Spark. Będzie on odpowiadał za odpowiednie przekazanie zapytania z Grafany do Sparka, a także za odbiór wyników i przesłanie ich do Grafany w odpowiednim formacie.
+
+
