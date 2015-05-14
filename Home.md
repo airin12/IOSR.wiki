@@ -7,13 +7,15 @@ Marcin Bogusz
 [Spotkanie 1](Spotkanie 1)  
 [Spotkanie 2](Spotkanie 2)  
 [Spotkanie 3](Spotkanie 3)  
-[Spotkanie 4](Spotkanie 4)
+[Spotkanie 4](Spotkanie 4)  
+[Spotkanie 5](Spotkanie 5)
 
 ## Spotkania z prowadzącym
 [Spotkanie z prowadzącym 1](Spotkanie z prowadzącym 1)  
 [Spotkanie z prowadzącym 2](Spotkanie z prowadzącym 2)  
 [Spotkanie z prowadzącym 3](Spotkanie z prowadzącym 3)  
 [Spotkanie z prowadzącym 4](Spotkanie z prowadzącym 4)  
+[Spotkanie z prowadzącym 5](Spotkanie z prowadzącym 5)  
 
 ## Dokumentacja
 [Wymagania funkcjonalne](Wymagania funkcjonalne)  
