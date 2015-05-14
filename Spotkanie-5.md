@@ -1,0 +1,1 @@
+Na spotkaniu został ustalony format wymiany danych pomiędzy Grafaną a REST Servicem. Przyjęte zostało, że (tak jak w przypadku zwykłego zapytania do OpenTSDB) będzie to zapytanie POST rozszerzone o dodatkowy parametr sql.
