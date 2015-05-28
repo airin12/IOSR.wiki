@@ -6,14 +6,15 @@ Scenariusz ma na celu sprawdzenie jak wydajne jest pobieranie danych przez slave
 Co najmniej 4 hosty.   
 Trzy z nich będą miały uruchomione:
 * HDFS Datanode
-* HBase regionserver
+* HBase regionserver  
+
 Jeden z nich będzie miał uruchomione:  
 * HDFS Namenode
 * HBase master  
 
 Co najmniej na jednym hoście musi być uruchomione OpenTSDB.  
 
-**Opis scenariusza:**
-1. Uruchomienie generatorów, aby zapełnić bazę. Sposób uruchamiania nie ma znaczenia, gdyż ten test się na tym nie skupia. Danych powinno być odpowiednio dużo.
-2. Uruchomienie jednego slave'a i kilkukrotne sprawdzenie szybkości wykonania joba testowego.
-3. Uruchomienie dodatkowych dwóch slave'ów i kilkukrotne sprawdzenie szybkości wykonania joba testowego. 
+**Opis scenariusza:**  
+1. Uruchomienie generatorów, aby zapełnić bazę. Sposób uruchamiania nie ma znaczenia, gdyż ten test się na tym nie skupia. Danych powinno być odpowiednio dużo.  
+2. Uruchomienie jednego slave'a i kilkukrotne sprawdzenie szybkości wykonania joba testowego.  
+3. Uruchomienie dodatkowych dwóch slave'ów i kilkukrotne sprawdzenie szybkości wykonania joba testowego.   
