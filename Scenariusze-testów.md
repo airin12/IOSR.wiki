@@ -7,10 +7,12 @@ Co najmniej 4 hosty.
 Trzy z nich będą miały uruchomione:
 * HDFS Datanode
 * HBase regionserver  
+* Spark Slave
 
 Jeden z nich będzie miał uruchomione:  
 * HDFS Namenode
 * HBase master  
+* Spark Master
 
 Co najmniej na jednym hoście musi być uruchomione OpenTSDB.  
 
@@ -28,14 +30,41 @@ Co najmniej 4 hosty.
 Trzy z nich będą miały uruchomione:
 * HDFS Datanode
 * HBase regionserver  
+* Spark Slave
 
 Jeden z nich będzie miał uruchomione:  
 * HDFS Namenode
 * HBase master  
+* Spark Master
 
 Co najmniej na jednym hoście musi być uruchomione OpenTSDB.  
 
 **Opis scenariusza:**  
 1. Uruchomienie generatorów, aby zapełnić bazę. Sposób uruchamiania nie ma znaczenia, gdyż ten test się na tym nie skupia. Danych powinno być odpowiednio dużo (np. wartości dla każdej sekundy w przedziale kilku godzin).  
-2. Uruchomienie jednego slave'a i wykonanie pomiarów czasu dla jednego slave'a. Pomiary powinny objąc różne zapytania SQL (np. select * from, select * from where ..). Powinny zostać przetestowane różne zakresy dat (np. kilka godzin, dane z całego dnia).
-3. Uruchomienie dodatkowych dwóch slave'ów i ponowne wykonanie testów opisanych w punkcie 2 w celu porównania szybkości działania.
+2. Uruchomienie jednego slave'a i wykonanie pomiarów czasu dla jednego slave'a. Pomiary powinny objąc różne zapytania SQL (np. select * from, select * from where ..). Powinny zostać przetestowane różne zakresy dat (np. kilka godzin, dane z całego dnia).  
+3. Uruchomienie dodatkowych dwóch slave'ów i ponowne wykonanie testów opisanych w punkcie 2 w celu porównania szybkości działania.  
+
+## 3. Testowanie wydajności generatorów
+**Opis:**  
+Scenariusz ma na celu sprawdzenie jak szybko dane mogą być zapisywane przez generatory do OpenTSDB. Generatory powinny być uruchomione na różnych hostach. Podczas testu będą mierzone średnie czasy odpowiedzi. Porównana zostanie wydajność z jedną uruchomioną instancją OpenTSDB oraz z 4 niezależnymi instancjami.
+
+**Wymagania:**  
+Co najmniej 4 hosty.   
+Trzy z nich będą miały uruchomione:
+* HDFS Datanode
+* HBase regionserver  
+* Spark Slave
+
+Jeden z nich będzie miał uruchomione:  
+* HDFS Namenode
+* HBase master 
+* Spark Master 
+
+Każdy host powinien mieć uruchomioną osobną instancję OpenTSDB. 
+
+**Opis scenariusza:**  
+1. Uruchomienie 4 instancji OpenTSDB na różnych hostach. Każda instancja jest niezależna. 
+2. Uruchomienie różnej ilości generatorów (np. 1, 4, 8). Generatory powinny być możliwie równo rozdzielone pomiędzy hosty. Każdy generator będzie wysyłał dane do tej samej instancji OpenTSDB.  
+3. Pomiar średniego czasu odpowiedzi od OpenTSDB dla różnej ilości hostów. 
+4. Ponowne przeprowadzenie testu z punktu 2 z tą różnicą, że generatory będą wysyłały dane do różnych instancji OpenTSDB.  
+5. Pomiar średniego czasu odpowiedzi dla różnej ilości hostów. Porównanie z wynikami z punktu 3.  
