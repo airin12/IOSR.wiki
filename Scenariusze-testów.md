@@ -15,6 +15,6 @@ Jeden z nich będzie miał uruchomione:
 Co najmniej na jednym hoście musi być uruchomione OpenTSDB.  
 
 **Opis scenariusza:**  
-1. Uruchomienie generatorów, aby zapełnić bazę. Sposób uruchamiania nie ma znaczenia, gdyż ten test się na tym nie skupia. Danych powinno być odpowiednio dużo.  
+1. Uruchomienie generatorów, aby zapełnić bazę. Sposób uruchamiania nie ma znaczenia, gdyż ten test się na tym nie skupia. Danych powinno być odpowiednio dużo (np. wartości dla każdej sekundy w przedziale kilku godzin).  
 2. Uruchomienie jednego slave'a i kilkukrotne sprawdzenie szybkości wykonania joba testowego.  
 3. Uruchomienie dodatkowych dwóch slave'ów i kilkukrotne sprawdzenie szybkości wykonania joba testowego.   
