@@ -1,0 +1,1 @@
+# Testowanie wydajności pobierania danych
