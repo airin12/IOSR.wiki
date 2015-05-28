@@ -3,10 +3,17 @@
 Scenariusz ma na celu sprawdzenie jak wydajne jest pobieranie danych przez slave node'y Apache Sparka. W tym celu powinien zostać stworzony specjalny job, który będzie polegał wyłącznie na pobraniu danych z HBase'a. Test powinien zostać przeprowadzony z użyciem jednego slave'a oraz z większą ilością slave'ów (np, trzech). Następnie będzie można sprawdzić jak dokładanie kolejnych slave'ów będzie zwiększać szybkość.
 
 **Wymagania:**
-Co najmniej 4 hosty. 
+Co najmniej 4 hosty.   
 Trzy z nich będą miały uruchomione:
 * HDFS Datanode
 * HBase regionserver
-Jeden z nich będzie miał uruchomione:
+Jeden z nich będzie miał uruchomione:  
 * HDFS Namenode
-* HBase master
+* HBase master  
+
+Co najmniej na jednym hoście musi być uruchomione OpenTSDB.  
+
+**Opis scenariusza:**
+1. Uruchomienie generatorów, aby zapełnić bazę. Sposób uruchamiania nie ma znaczenia, gdyż ten test się na tym nie skupia. Danych powinno być odpowiednio dużo.
+2. Uruchomienie jednego slave'a i kilkukrotne sprawdzenie szybkości wykonania joba testowego.
+3. Uruchomienie dodatkowych dwóch slave'ów i kilkukrotne sprawdzenie szybkości wykonania joba testowego. 
