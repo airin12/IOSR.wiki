@@ -4,6 +4,7 @@ Uwagi prowadzącego:
 * timestampy używane w obecnej formie w Grafanie są niewygodne, należałoby to zmienić
 * należy dodać walidację do TSDBQueryParametrization ("Co jeśli użytkownik wpisze 'Ala ma kota' jako timestamp?")
 * należy wrzucić kod Grafany na repo.
+
 Omówione zostały zaproponowane przez nas przypadki testowe:
 Pierwszy z zaproponowanych został zaaprobowany przez prowadzącego, przy czym chciałby, aby wykonać testy przy liczbie slavów od 1 do 4 i stałej ilości danych.
 Drugi test powinien mieć dwie zmienne: jedną wielkość infrastruktury (ilość slavów, wielkość środowiska), drugi wymiar - ilość danych podlegających zapytaniu (np. zakres 1h, 2h, 4h..).
