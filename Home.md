@@ -17,7 +17,7 @@ Marcin Bogusz
 [Spotkanie z prowadzącym 4](Spotkanie z prowadzącym 4)  
 [Spotkanie z prowadzącym 5](Spotkanie z prowadzącym 5)  
 [Spotkanie z prowadzącym 6](Spotkanie z prowadzącym 6)  
-
+[Spotkanie z prowadzącym 7](Spotkanie z prowadzącym 7)  
 ## Dokumentacja
 [Wymagania funkcjonalne](Wymagania funkcjonalne)  
 [Architektura systemu](Architektura systemu)  
