@@ -21,5 +21,5 @@ Marcin Bogusz
 ## Dokumentacja
 [Wymagania funkcjonalne](Wymagania funkcjonalne)  
 [Architektura systemu](Architektura systemu)  
-[Scenariusze testów](Scenariusze testów)
+[Scenariusze testów](Scenariusze testów)  
 [Raport z pokrycia testami jednostkowymi](Raporty z pokrycia testami jednostkowymi)
