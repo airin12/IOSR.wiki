@@ -23,3 +23,4 @@ Marcin Bogusz
 [Architektura systemu](Architektura systemu)  
 [Scenariusze testów](Scenariusze testów)  
 [Raport z pokrycia testami jednostkowymi](Raporty z pokrycia testami jednostkowymi)
+[Raport z wykonania testów wydajności](Raport z wykonania testów wydajności)
