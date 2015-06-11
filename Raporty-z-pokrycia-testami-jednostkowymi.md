@@ -16,4 +16,14 @@ Stosunkowo niskie pokrycie testami w pakiecie pl.edu.agh.spark wynika z trudnoś
 Wartości pokrycia testami jednostkowymi zostaływ wygenerowane za pomocą IntelliJa ("Run all tests with coverage" z menu kontekstowego struktury projektu). Poniżej screen:
 ![](http://oi61.tinypic.com/21mdf2u.jpg)
 
-## 
+## Generator
+Dla modułu Generator znajdującego się na branchu generator udało się osiągnąć pokrycie testami jednostkowymi na poziomie:
+* 55 procent linii kodu
+* 65 procent metod
+
+Pokrycie testami jednostkowymi w rozbiciu na poszczególne pakiety prezentuje się następująco:
+* pl.edu.agh.iosr.config - 96% linii / 96% metod
+* pl.edu.agh.iosr.data - 35% linii / 34% metod
+* pl.edu.agh.iosr.generator - 100% linii / 30% metod
+* pl.edu.agh.iosr.http - 85% linii / 56% metod
+* pl.edu.agh.iosr.worker - 56% linii / 39% metod
