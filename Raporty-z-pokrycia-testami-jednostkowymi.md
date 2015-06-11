@@ -14,6 +14,7 @@ Najwyższe pokrycie testami jednostkowymi udało się uzyskać dla kluczowych z 
 Stosunkowo niskie pokrycie testami w pakiecie pl.edu.agh.spark wynika z trudności w mockowaniu klas OpenTSDB i Apache Sparka, z których korzystaliśmy w naszym projekcie. Bardzo często były to niskopoziomowe klasy tych frameworków, często klasy finalne i wiele metod statycznych (w obu przypadkach problemy z mockowaniem zależności dla testów jednostkowych). Warto jednak podkreślić, że logika klas z pakietu pl.edu.agh.spark jest stosunkowa prosta w stosunku do innych pakietów - najczęściej jest to oddelegowanie pewnych zadań do wykonania do frameworków. Ich poprawność łatwo zweryfikować poprzez testy manualne.
 
 Wartości pokrycia testami jednostkowymi zostaływ wygenerowane za pomocą IntelliJa ("Run all tests with coverage" z menu kontekstowego struktury projektu). Poniżej screen:
+
 ![](http://oi61.tinypic.com/21mdf2u.jpg)
 
 ## Generator
@@ -27,3 +28,7 @@ Pokrycie testami jednostkowymi w rozbiciu na poszczególne pakiety prezentuje si
 * pl.edu.agh.iosr.generator - 100% linii / 30% metod
 * pl.edu.agh.iosr.http - 85% linii / 56% metod
 * pl.edu.agh.iosr.worker - 56% linii / 39% metod
+
+Wartości pokrycia testami jednostkowymi zostaływ wygenerowane za pomocą IntelliJa ("Run all tests with coverage" z menu kontekstowego struktury projektu). Poniżej screen:
+
+![](http://oi62.tinypic.com/2le6om0.jpg)
