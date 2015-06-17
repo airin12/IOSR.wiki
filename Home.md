@@ -19,6 +19,7 @@ Marcin Bogusz
 [Spotkanie z prowadzącym 6](Spotkanie z prowadzącym 6)  
 [Spotkanie z prowadzącym 7](Spotkanie z prowadzącym 7)  
 ## Dokumentacja
+[Wizja](Wizja)
 [Wymagania funkcjonalne](Wymagania funkcjonalne)  
 [Architektura systemu](Architektura systemu)  
 [Scenariusze testów](Scenariusze testów)  
